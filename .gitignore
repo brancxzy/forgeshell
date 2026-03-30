@@ -1,0 +1,6 @@
+*.o
+forgeshell
+forgeshell_test
+.DS_Store
+.vscode/
+.idea/
